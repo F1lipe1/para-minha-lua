@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Minha Lua</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --sepia-bg: #f4ecd8;
+            --sepia-text: #4a3525;
+            --sepia-border: #b89f81;
+            --sepia-button: #8b6d51;
+        }
+
+        body, html {
+            margin: 0; padding: 0; width: 100%; height: 100%;
+            background-color: var(--sepia-bg);
+            color: var(--sepia-text);
+            font-family: 'Lora', serif;
+            display: flex; flex-direction: column; align-items: center;
+        }
+
+        /* Tela de Entrada para ativar a música */
+        #intro-screen {
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            height: 100vh; text-align: center; padding: 20px;
+            transition: opacity 1.5s ease;
+        }
+
+        .btn-play {
+            background-color: transparent;
+            border: 1px solid var(--sepia-button);
+            color: var(--sepia-button);
+            padding: 15px 30px; font-size: 1.1rem; font-family: 'Lora', serif;
+            border-radius: 5px; cursor: pointer; transition: all 0.3s ease;
+            text-transform: uppercase; letter-spacing: 1px;
+        }
+
+        .btn-play:hover { background-color: var(--sepia-button); color: var(--sepia-bg); }
+
+        /* Conteúdo da Carta (Escondido no início) */
+        #main-content {
+            display: none; opacity: 0;
+            max-width: 600px; padding: 40px 20px; text-align: left;
+            transition: opacity 2s ease;
+        }
+
+        .img-container {
+            text-align: center;
+        }
+
+        .moon-img {
+            width: 100%; max-width: 350px; border-radius: 15px; margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(74, 53, 37, 0.2);
+            filter: sepia(0.3);
+        }
+
+        .letter-text {
+            line-height: 1.8; font-size: 1.1rem;
+            white-space: pre-wrap; padding: 30px;
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid var(--sepia-border); border-radius: 10px;
+        }
+
+        .signature {
+            font-family: 'Dancing Script', cursive; font-size: 2.5rem;
+            margin-top: 40px; text-align: right; color: var(--sepia-text);
+        }
+
+        .hidden { display: none !important; }
+    </style>
+</head>
+<body>
+
+    <div id="intro-screen">
+        <p style="font-style: italic; margin-bottom: 30px;">"A distância é apenas um detalhe quando a conexão é de alma."</p>
+        <button class="btn-play" onclick="startExperience()">Ler com o coração</button>
+    </div>
+
+    <div id="main-content">
+        <div class="img-container">
+            <img src="lua.png" alt="Desenho da Lua" class="moon-img">
+        </div>
+        
+        <div class="letter-text">Feliz aniversário, minha pretinha! Te desejo saúde, prosperidade, felicidade, maturidade, sabedoria e tudo de melhor que o universo poderia oferecer a você. De todas as almas desse plano, fico muito feliz de poder dizer que a minha conexão mais viva e mais forte é todinha com você.
+
+Queria muito poder estar aí, e te abraçar, e sorrir contigo, e rir das tuas gracinhas que só você faz, e te mostrar a bunda peluda e viver ao teu lado para sempre.
+
+Sinto demais a sua falta, e meu coração grita como se eu tivesse abandonado uma parte de mim. Essa ausência deixou uma lacuna no meu dia a dia que só você consegue preencher.
+
+Mesmo não estando aí, espero que seu dia seja incrível e que você consiga aproveitar colocando um pedacinho de mim nos teus pensamentos, porque minha maior vontade era estar aí.
+
+Ria bastante, converse, se distraia e esqueça um pouco de todo esse peso que o ENEM te dá. Amanhã é o teu dia e nada tem que ser peso nele. Não deixe que nenhum momento desagradável acabe com o seu dia. Lute muito por isso.
+
+Sei que, nos dias atuais, não estou nos meus 100% e também sei que errei algumas vezes. Não sou perfeito e estou longe disso. Peço para você me dar um tempinho, que logo logo fico melhor.
+
+Apesar de tudo, só peço para você acreditar que eu te amo muito e sempre vou te amar nesta e em outras vidas...
+
+Tenho certeza de que, em outra vida, nos encontraremos, viveremos e morreremos felizes, com a mesma aliança no dedo que eu lhe entregarei no altar, enquanto prometo te amar em todas as situações e, com muito orgulho, te chamarei de mulher da minha vida.
+
+Como não posso acelerar os planos de Deus nesta realidade, de coração quentinho torço para você encontrar alguém que seja legal e que te trate tão bem quanto eu sei que te trataria.
+
+No final, sei que foi melhor eu ter vindo para cá e que agora temos a possibilidade de crescermos e amadurecermos bem mais do que se estivéssemos juntos, e isso é o que conforta meu coração. Eu espero muito, muito, muito que sempre tenhamos a mesma essência e que consigamos atingir todos os nossos objetivos.
+
+Que sempre possamos ser melhores amigos, fiéis uns aos outros e o porto seguro que segura o outro nos momentos difíceis da vida.
+
+Sempre conte comigo, minha princesa.</div>
+
+        <div class="signature">
+            Com amor e muitas lágrimas nos olhos,<br>
+            Do Lifipi,<br>
+            Para a minha Lua.
+        </div>
+    </div>
+
+    <iframe id="music-player" width="0" height="0" src="" frameborder="0" allow="autoplay"></iframe>
+
+    <script>
+        function startExperience() {
+            // O ID da música já foi inserido abaixo
+            document.getElementById('music-player').src = "https://www.youtube.com/embed/iojYDSjKK00?autoplay=1";
+            
+            const intro = document.getElementById('intro-screen');
+            const main = document.getElementById('main-content');
+            
+            intro.style.opacity = '0';
+            setTimeout(() => {
+                intro.classList.add('hidden');
+                main.style.display = 'block';
+                setTimeout(() => main.style.opacity = '1', 100);
+            }, 1000);
+        }
+    </script>
+</body>
+</html>
